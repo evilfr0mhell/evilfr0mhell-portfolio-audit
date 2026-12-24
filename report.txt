@@ -1,0 +1,32 @@
+Аудит портфолио · https://evilfr0mhell.github.io/evilfr0mhell-portfolio/ · окно 400 px
+
+SEO
+  [OK] Title — Никита Толмачёв — веб-дизайн и графика
+  [OK] Meta description — Портфолио Никиты Толмачёва, веб-дизайнера из Санкт-Петербурга. Избранные плакаты, графические композиции и контакты.
+  [OK] Один h1 — Найдено: 1
+  [OK] Атрибут alt у изображений — У всех есть alt. Пустых: 1.
+  [ПРОВЕРИТЬ] Open Graph — Отсутствуют: og:image, og:url
+
+Структура и доступность
+  [OK] Язык страницы — ru
+  [OK] Порядок заголовков — При углублении уровни идут по порядку.
+
+axe-core (страница) — 38 пройденных правил, 0 нарушений, 0 для ручной проверки
+
+Ссылки
+  [OK] Новые вкладки с явным rel — Нет ссылок target="_blank" без noopener или noreferrer.
+  [OK] Явные HTTP-адреса — Ссылки на http:// в проверенных атрибутах отсутствуют.
+
+Первая загрузка
+  Запросов: 7. Тела ответов: 235,48 КиБ.
+  109,89 КиБ · image · /evilfr0mhell-portfolio/images/works/composition-preview.webp
+  45,84 КиБ · script · /evilfr0mhell-portfolio/assets/index-DFyNOVG_.js
+  42,85 КиБ · image · /evilfr0mhell-portfolio/images/works/perspective.webp
+  20,35 КиБ · image · /evilfr0mhell-portfolio/images/works/sincerity.webp
+  10,64 КиБ · image · /evilfr0mhell-portfolio/images/works/people.webp
+
+После открытия первой работы
+  Запросов: 1. Тела ответов: 0,7 КиБ.
+  0,7 КиБ · fetch · /evilfr0mhell-portfolio/work-descriptions.json
+
+axe-core (открытая работа) — 18 пройденных правил, 0 нарушений, 0 для ручной проверки

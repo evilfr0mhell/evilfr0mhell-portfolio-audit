@@ -1,0 +1,146 @@
+{
+  "target": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/",
+  "width": 400,
+  "initial": [
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/",
+      "kind": "document",
+      "status": 200,
+      "bytes": 2524,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/assets/index-DFyNOVG_.js",
+      "kind": "script",
+      "status": 200,
+      "bytes": 46940,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/assets/index-IL8VZrot.css",
+      "kind": "stylesheet",
+      "status": 200,
+      "bytes": 3529,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/images/works/perspective.webp",
+      "kind": "image",
+      "status": 200,
+      "bytes": 43879,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/images/works/composition-preview.webp",
+      "kind": "image",
+      "status": 200,
+      "bytes": 112530,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/images/works/sincerity.webp",
+      "kind": "image",
+      "status": 200,
+      "bytes": 20839,
+      "failure": null,
+      "finished": true
+    },
+    {
+      "phase": "initial",
+      "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/images/works/people.webp",
+      "kind": "image",
+      "status": 200,
+      "bytes": 10891,
+      "failure": null,
+      "finished": true
+    }
+  ],
+  "settled": true,
+  "gallery": {
+    "opened": true,
+    "settled": true,
+    "requests": [
+      {
+        "phase": "gallery",
+        "url": "https://evilfr0mhell.github.io/evilfr0mhell-portfolio/work-descriptions.json",
+        "kind": "fetch",
+        "status": 200,
+        "bytes": 720,
+        "failure": null,
+        "finished": true
+      }
+    ],
+    "accessibility": {
+      "passes": 18,
+      "violations": [],
+      "manual": []
+    }
+  },
+  "seo": [
+    {
+      "label": "Title",
+      "status": "ok",
+      "detail": "Никита Толмачёв — веб-дизайн и графика"
+    },
+    {
+      "label": "Meta description",
+      "status": "ok",
+      "detail": "Портфолио Никиты Толмачёва, веб-дизайнера из Санкт-Петербурга. Избранные плакаты, графические композиции и контакты."
+    },
+    {
+      "label": "Один h1",
+      "status": "ok",
+      "detail": "Найдено: 1"
+    },
+    {
+      "label": "Атрибут alt у изображений",
+      "status": "ok",
+      "detail": "У всех есть alt. Пустых: 1."
+    },
+    {
+      "label": "Open Graph",
+      "status": "warning",
+      "detail": "Отсутствуют: og:image, og:url"
+    }
+  ],
+  "structure": [
+    {
+      "label": "Язык страницы",
+      "status": "ok",
+      "detail": "ru"
+    },
+    {
+      "label": "Порядок заголовков",
+      "status": "ok",
+      "detail": "При углублении уровни идут по порядку."
+    }
+  ],
+  "safety": [
+    {
+      "label": "Новые вкладки с явным rel",
+      "status": "ok",
+      "detail": "Нет ссылок target=\"_blank\" без noopener или noreferrer."
+    },
+    {
+      "label": "Явные HTTP-адреса",
+      "status": "ok",
+      "detail": "Ссылки на http:// в проверенных атрибутах отсутствуют."
+    }
+  ],
+  "accessibility": {
+    "passes": 38,
+    "violations": [],
+    "manual": []
+  }
+}
